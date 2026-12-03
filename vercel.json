@@ -1,0 +1,22 @@
+{
+  "headers": [
+    {
+      "source": "/",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://keyboardpuzzle.com/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/index.html",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://keyboardpuzzle.com/>; rel=\"canonical\""
+        }
+      ]
+    }
+  ]
+}

@@ -3,6 +3,7 @@
   import Game from "./Game.svelte";
   import Result from "./Result.svelte";
   import About from "./About.svelte";
+  import MigrationBanner from "./MigrationBanner.svelte";
   import { getTimeFromQuery } from "./helpers";
 
   let gameState = "start";
@@ -25,6 +26,7 @@
 
 <div class="container">
   <div class="app">
+    <MigrationBanner />
     <h1>Keyboard Puzzle</h1>
     {#if gameState === "start"}
       <Start {timeInSeconds} on:start={handleStart} />
