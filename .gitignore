@@ -169,7 +169,12 @@ dist
 .pnp.*
 
 # IntelliJ based IDEs
+
 .idea
 
 # Finder (MacOS) folder config
+
 .DS_Store
+
+# System skills
+skills/system/run-workflow/
