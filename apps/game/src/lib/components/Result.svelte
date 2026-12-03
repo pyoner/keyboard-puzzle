@@ -46,7 +46,9 @@
 			href={shareOnTwitter(score)}
 			class="btn btn-info btn-lg"
 			target="_blank"
-			rel="noopener noreferrer">Share on Twitter</a
+			rel="noopener noreferrer"
 		>
+			Share on Twitter
+		</a>
 	</div>
 </div>

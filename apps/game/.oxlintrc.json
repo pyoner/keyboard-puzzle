@@ -1,0 +1,12 @@
+{
+	"env": {
+		"browser": true
+	},
+	"ignorePatterns": [
+		".svelte-kit/**",
+		"build/**",
+		"drizzle/**",
+		"static/**",
+		"src/worker-configuration.d.ts"
+	]
+}

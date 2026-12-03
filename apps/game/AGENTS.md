@@ -3,8 +3,8 @@
 ## Project Configuration
 
 - **Language**: TypeScript
-- **Toolchain CLI**: Vite+ (`vp`)
-- **Framework**: SvelteKit with Svelte 5
+- **Toolchain CLI**: Vite+ (`vp`) + `@rsvelte/cli` (`rsvelte`)
+- **Framework**: SvelteKit with Svelte 5 (runes mode)
 - **Runtime**: Cloudflare Workers
 - **Database**: Drizzle ORM with libSQL
 - **Testing**: Vitest + Playwright
@@ -25,15 +25,14 @@ vp run preview          # Preview production build (wrangler dev)
 ### Type Checking
 
 ```bash
-vp run check            # svelte-check (TS + Svelte types)
-vp run check:watch      # Watch mode for type checking
+vp run check            # svelte-kit sync && rsvelte typecheck (via tsrs)
 ```
 
 ### Linting & Formatting
 
 ```bash
-vp run lint             # Oxfmt + Oxlint check
-vp run format           # Auto-format with Oxfmt
+vp run lint             # rsvelte format lint --check (formatting + oxlint/svelte lint)
+vp run format           # Auto-format with rsvelte format
 ```
 
 ### Testing
@@ -70,23 +69,24 @@ vp run cf-typegen       # Generate Cloudflare types
 
 ## Code Style
 
-### Formatting (Oxfmt)
+### Formatting (`rsvelte format`)
 
+- Configured via `.oxfmtrc.json`
 - **Use tabs** for indentation
 - **Single quotes** for strings
 - **No trailing commas**
 - **Print width**: 100 characters
 
-### Linting (Oxlint)
+### Linting (`rsvelte lint`)
 
-- Uses Oxlint through Vite+.
-- Oxfmt handles formatting and Tailwind class sorting.
+- Uses `@rsvelte/cli` (oxlint + built-in `svelte/*` rules), configured via `.oxlintrc.json`.
+- `rsvelte format` handles formatting and Tailwind class sorting via `prettier-plugin-tailwindcss`.
 
 ### Tailwind CSS
 
 - Uses Tailwind CSS v4 via `@tailwindcss/vite`
 - Import in `src/routes/layout.css`: `@import "tailwindcss"`
-- Oxfmt sorts Tailwind classes using `src/routes/layout.css`.
+- `rsvelte format` sorts Tailwind classes using `src/routes/layout.css`.
 
 ### daisyUI
 
