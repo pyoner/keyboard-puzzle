@@ -10,7 +10,7 @@ export function getTimeFromQuery(url: Location) {
 	return time;
 }
 
-export function shareOnTwitter(score: unknown) {
+export function shareOnTwitter(score: number) {
 	const tweetText = `I scored ${score} points in the Keyboard Puzzle Game, built with ChatGPT by @pyoner! Can you beat my score? 🤔🎮 #keyboardpuzzlegame #chatgpt #ai #games`;
 	const tweetUrl = 'https://keyboardpuzzle.com/';
 	const encodedText = encodeURIComponent(tweetText);

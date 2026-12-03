@@ -5,7 +5,9 @@ export default defineConfig({
     "apps/game/**": "vp exec --filter game -- oxfmt",
     "apps/game/**/*.{js,cjs,mjs,jsx,ts,cts,mts,tsx,svelte,vue,astro}": "vp lint",
   },
-  fmt: {},
+  fmt: {
+    ignorePatterns: ["apps/game/src/worker-configuration.d.ts"],
+  },
   lint: {
     jsPlugins: [{ name: "vite-plus", specifier: "vite-plus/oxlint-plugin" }],
     rules: { "vite-plus/prefer-vite-plus-imports": "error" },

@@ -21,7 +21,7 @@ describe('shuffle', () => {
 	it('contains all original elements', () => {
 		const arr = [1, 2, 3, 4, 5];
 		const result = shuffle(arr);
-		expect(result.sort()).toEqual(arr);
+		expect(result.sort((a, b) => a - b)).toEqual(arr);
 	});
 
 	it('does not mutate original array', () => {
